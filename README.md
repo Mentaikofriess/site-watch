@@ -49,7 +49,7 @@ alerts in different chats.
 ### 2. Create the GitHub repo and add the two secrets
 
 1. github.com → **New repository** → owner `Mentaikofriess`, name
-   **`site-watch`**, **Private**, *don't* add a README/licence → Create.
+   **`site-watch`**, *don't* add a README/licence → Create. (This repo was created Private and made **public** on 2026-09-24 so 5-minute checks are free; see Cost below.)
 2. Repo → **Settings → Secrets and variables → Actions → New repository
    secret**, twice:
    - `TELEGRAM_BOT_TOKEN` = the token from step 1.3
