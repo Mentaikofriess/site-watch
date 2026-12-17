@@ -1,66 +1,66 @@
 {
-  "checkedAt": "2026-12-17T19:52:04.168Z",
+  "checkedAt": "2026-12-17T23:10:22.643Z",
   "vantage": "github",
   "ipv6Available": false,
   "sites": {
     "portfolio": {
       "state": "up",
-      "reason": "200 in 151 ms",
+      "reason": "200 in 312 ms",
       "url": "https://www.lucaslimky.com/",
       "group": "lucas",
-      "ms": 151,
+      "ms": 312,
       "ipv6Checked": false,
-      "streak": 351,
+      "streak": 352,
       "alerted": "up"
     },
     "burnt-ends": {
       "state": "up",
-      "reason": "200 in 350 ms",
+      "reason": "200 in 377 ms",
       "url": "https://burntends.com.sg/",
       "group": "behg",
-      "ms": 350,
+      "ms": 377,
       "ipv6Checked": false,
-      "streak": 1,
+      "streak": 2,
       "alerted": "up"
     },
     "meatsmith": {
       "state": "up",
-      "reason": "200 in 143 ms",
+      "reason": "200 in 330 ms",
       "url": "https://meatsmith.com.sg/",
       "group": "behg",
-      "ms": 143,
+      "ms": 330,
       "ipv6Checked": false,
-      "streak": 2,
+      "streak": 3,
       "alerted": "up"
     },
     "bakery": {
       "state": "up",
-      "reason": "200 in 337 ms",
+      "reason": "200 in 399 ms",
       "url": "https://bakery.burntends.com.sg/",
       "group": "behg",
-      "ms": 337,
+      "ms": 399,
       "ipv6Checked": false,
-      "streak": 2,
+      "streak": 3,
       "alerted": "up"
     },
     "cellars": {
       "state": "up",
-      "reason": "200 in 5510 ms",
+      "reason": "200 in 397 ms",
       "url": "https://burntendscellars.com.sg/",
       "group": "behg",
-      "ms": 5510,
+      "ms": 397,
       "ipv6Checked": false,
-      "streak": 2,
+      "streak": 3,
       "alerted": "up"
     },
     "meatsmith-xpress": {
       "state": "up",
-      "reason": "200 in 352 ms",
+      "reason": "200 in 403 ms",
       "url": "https://xpress.meatsmith.com.sg/",
       "group": "behg",
-      "ms": 352,
+      "ms": 403,
       "ipv6Checked": false,
-      "streak": 2,
+      "streak": 3,
       "alerted": "up"
     }
   }
