@@ -1,56 +1,56 @@
 {
-  "checkedAt": "2026-12-20T21:54:17.813Z",
+  "checkedAt": "2026-12-21T00:51:06.296Z",
   "vantage": "github",
   "ipv6Available": false,
   "sites": {
     "portfolio": {
       "state": "up",
-      "reason": "200 in 573 ms",
+      "reason": "200 in 521 ms",
       "url": "https://www.lucaslimky.com/",
       "group": "lucas",
-      "ms": 573,
+      "ms": 521,
       "ipv6Checked": false,
-      "streak": 368,
+      "streak": 369,
       "alerted": "up"
     },
     "burnt-ends": {
       "state": "up",
-      "reason": "200 in 306 ms",
+      "reason": "200 in 311 ms",
       "url": "https://burntends.com.sg/",
       "group": "behg",
-      "ms": 306,
+      "ms": 311,
       "ipv6Checked": false,
-      "streak": 2,
+      "streak": 3,
       "alerted": "up"
     },
     "meatsmith": {
       "state": "up",
-      "reason": "200 in 56 ms",
+      "reason": "200 in 49 ms",
       "url": "https://meatsmith.com.sg/",
       "group": "behg",
-      "ms": 56,
+      "ms": 49,
       "ipv6Checked": false,
-      "streak": 2,
+      "streak": 3,
       "alerted": "up"
     },
     "bakery": {
       "state": "up",
-      "reason": "200 in 308 ms",
+      "reason": "200 in 295 ms",
       "url": "https://bakery.burntends.com.sg/",
       "group": "behg",
-      "ms": 308,
+      "ms": 295,
       "ipv6Checked": false,
-      "streak": 2,
+      "streak": 3,
       "alerted": "up"
     },
     "cellars": {
       "state": "up",
-      "reason": "200 in 329 ms",
+      "reason": "200 in 695 ms",
       "url": "https://burntendscellars.com.sg/",
       "group": "behg",
-      "ms": 329,
+      "ms": 695,
       "ipv6Checked": false,
-      "streak": 2,
+      "streak": 3,
       "alerted": "up"
     },
     "meatsmith-xpress": {
@@ -60,7 +60,7 @@
       "group": "behg",
       "ms": 288,
       "ipv6Checked": false,
-      "streak": 2,
+      "streak": 3,
       "alerted": "up"
     }
   }
