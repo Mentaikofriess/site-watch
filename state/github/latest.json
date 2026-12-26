@@ -1,66 +1,66 @@
 {
-  "checkedAt": "2026-12-25T23:54:00.191Z",
+  "checkedAt": "2026-12-26T03:48:34.089Z",
   "vantage": "github",
   "ipv6Available": false,
   "sites": {
     "portfolio": {
       "state": "up",
-      "reason": "200 in 219 ms",
+      "reason": "200 in 397 ms",
       "url": "https://www.lucaslimky.com/",
       "group": "lucas",
-      "ms": 219,
+      "ms": 397,
       "ipv6Checked": false,
-      "streak": 389,
+      "streak": 390,
       "alerted": "up"
     },
     "burnt-ends": {
       "state": "up",
-      "reason": "200 in 367 ms",
+      "reason": "200 in 464 ms",
       "url": "https://burntends.com.sg/",
       "group": "behg",
-      "ms": 367,
+      "ms": 464,
       "ipv6Checked": false,
-      "streak": 10,
+      "streak": 11,
       "alerted": "up"
     },
     "meatsmith": {
       "state": "up",
-      "reason": "200 in 151 ms",
+      "reason": "200 in 291 ms",
       "url": "https://meatsmith.com.sg/",
       "group": "behg",
-      "ms": 151,
+      "ms": 291,
       "ipv6Checked": false,
-      "streak": 10,
+      "streak": 11,
       "alerted": "up"
     },
     "bakery": {
       "state": "up",
-      "reason": "200 in 531 ms",
+      "reason": "200 in 515 ms",
       "url": "https://bakery.burntends.com.sg/",
       "group": "behg",
-      "ms": 531,
+      "ms": 515,
       "ipv6Checked": false,
-      "streak": 10,
+      "streak": 11,
       "alerted": "up"
     },
     "cellars": {
       "state": "up",
-      "reason": "200 in 533 ms",
+      "reason": "200 in 562 ms",
       "url": "https://burntendscellars.com.sg/",
       "group": "behg",
-      "ms": 533,
+      "ms": 562,
       "ipv6Checked": false,
-      "streak": 10,
+      "streak": 11,
       "alerted": "up"
     },
     "meatsmith-xpress": {
       "state": "up",
-      "reason": "200 in 617 ms",
+      "reason": "200 in 561 ms",
       "url": "https://xpress.meatsmith.com.sg/",
       "group": "behg",
-      "ms": 617,
+      "ms": 561,
       "ipv6Checked": false,
-      "streak": 10,
+      "streak": 11,
       "alerted": "up"
     }
   }
