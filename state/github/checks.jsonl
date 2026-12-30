@@ -1,4 +1,3 @@
-{"at":"2026-12-23T21:29:32.612Z","sites":{"portfolio":["up",434],"burnt-ends":["up",325],"meatsmith":["up",119],"bakery":["up",290],"cellars":["up",297],"meatsmith-xpress":["up",547]}}
 {"at":"2026-12-24T01:44:20.349Z","sites":{"portfolio":["up",303],"burnt-ends":["up",475],"meatsmith":["up",276],"bakery":["up",517],"cellars":["up",731],"meatsmith-xpress":["up",525]}}
 {"at":"2026-12-24T07:54:30.538Z","sites":{"portfolio":["up",367],"burnt-ends":["up",499],"meatsmith":["up",300],"bakery":["up",521],"cellars":["up",517],"meatsmith-xpress":["up",513]}}
 {"at":"2026-12-24T15:16:26.814Z","sites":{"portfolio":["up",193],"burnt-ends":["up",508],"meatsmith":["up",298],"bakery":["up",845],"cellars":["up",584],"meatsmith-xpress":["up",571]}}
@@ -27,3 +26,4 @@
 {"at":"2026-12-30T02:55:01.482Z","sites":{"portfolio":["up",225],"burnt-ends":["up",299],"meatsmith":["up",138],"bakery":["up",386],"cellars":["up",360],"meatsmith-xpress":["up",345]}}
 {"at":"2026-12-30T10:10:02.068Z","sites":{"portfolio":["up",465],"burnt-ends":["up",473],"meatsmith":["up",56],"bakery":["up",314],"cellars":["up",366],"meatsmith-xpress":["up",366]}}
 {"at":"2026-12-30T17:39:24.207Z","sites":{"portfolio":["up",371],"burnt-ends":["up",534],"meatsmith":["up",303],"bakery":["up",658],"cellars":["up",554],"meatsmith-xpress":["up",568]}}
+{"at":"2026-12-30T22:57:16.655Z","sites":{"portfolio":["up",319],"burnt-ends":["down",20021,"timeout after 20s (twice)"],"meatsmith":["down",20021,"timeout after 20s (twice)"],"bakery":["down",20021,"timeout after 20s (twice)"],"cellars":["down",20021,"timeout after 20s (twice)"],"meatsmith-xpress":["down",20021,"timeout after 20s (twice)"]}}
