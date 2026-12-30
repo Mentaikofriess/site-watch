@@ -1,66 +1,66 @@
 {
-  "checkedAt": "2026-12-30T02:55:01.482Z",
+  "checkedAt": "2026-12-30T10:10:02.068Z",
   "vantage": "github",
   "ipv6Available": false,
   "sites": {
     "portfolio": {
       "state": "up",
-      "reason": "200 in 225 ms",
+      "reason": "200 in 465 ms",
       "url": "https://www.lucaslimky.com/",
       "group": "lucas",
-      "ms": 225,
+      "ms": 465,
       "ipv6Checked": false,
-      "streak": 406,
+      "streak": 407,
       "alerted": "up"
     },
     "burnt-ends": {
       "state": "up",
-      "reason": "200 in 299 ms",
+      "reason": "200 in 473 ms",
       "url": "https://burntends.com.sg/",
       "group": "behg",
-      "ms": 299,
+      "ms": 473,
       "ipv6Checked": false,
-      "streak": 27,
+      "streak": 28,
       "alerted": "up"
     },
     "meatsmith": {
       "state": "up",
-      "reason": "200 in 138 ms",
+      "reason": "200 in 56 ms",
       "url": "https://meatsmith.com.sg/",
       "group": "behg",
-      "ms": 138,
+      "ms": 56,
       "ipv6Checked": false,
-      "streak": 27,
+      "streak": 28,
       "alerted": "up"
     },
     "bakery": {
       "state": "up",
-      "reason": "200 in 386 ms",
+      "reason": "200 in 314 ms",
       "url": "https://bakery.burntends.com.sg/",
       "group": "behg",
-      "ms": 386,
+      "ms": 314,
       "ipv6Checked": false,
-      "streak": 27,
+      "streak": 28,
       "alerted": "up"
     },
     "cellars": {
       "state": "up",
-      "reason": "200 in 360 ms",
+      "reason": "200 in 366 ms",
       "url": "https://burntendscellars.com.sg/",
       "group": "behg",
-      "ms": 360,
+      "ms": 366,
       "ipv6Checked": false,
-      "streak": 27,
+      "streak": 28,
       "alerted": "up"
     },
     "meatsmith-xpress": {
       "state": "up",
-      "reason": "200 in 345 ms",
+      "reason": "200 in 366 ms",
       "url": "https://xpress.meatsmith.com.sg/",
       "group": "behg",
-      "ms": 345,
+      "ms": 366,
       "ipv6Checked": false,
-      "streak": 27,
+      "streak": 28,
       "alerted": "up"
     }
   }
