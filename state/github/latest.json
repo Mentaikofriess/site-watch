@@ -1,67 +1,67 @@
 {
-  "checkedAt": "2026-12-31T03:25:15.344Z",
+  "checkedAt": "2026-12-31T11:23:07.847Z",
   "vantage": "github",
   "ipv6Available": false,
   "sites": {
     "portfolio": {
       "state": "up",
-      "reason": "200 in 347 ms",
+      "reason": "200 in 336 ms",
       "url": "https://www.lucaslimky.com/",
       "group": "lucas",
-      "ms": 347,
+      "ms": 336,
       "ipv6Checked": false,
-      "streak": 410,
+      "streak": 411,
       "alerted": "up"
     },
     "burnt-ends": {
-      "state": "down",
-      "reason": "timeout after 20s (twice)",
+      "state": "up",
+      "reason": "200 in 602 ms",
       "url": "https://burntends.com.sg/",
       "group": "behg",
-      "ms": 20021,
+      "ms": 602,
       "ipv6Checked": false,
-      "streak": 2,
-      "alerted": "down"
+      "streak": 1,
+      "alerted": "up"
     },
     "meatsmith": {
-      "state": "down",
-      "reason": "timeout after 20s (twice)",
+      "state": "up",
+      "reason": "200 in 491 ms",
       "url": "https://meatsmith.com.sg/",
       "group": "behg",
-      "ms": 20011,
+      "ms": 491,
       "ipv6Checked": false,
-      "streak": 2,
-      "alerted": "down"
+      "streak": 1,
+      "alerted": "up"
     },
     "bakery": {
-      "state": "down",
-      "reason": "timeout after 20s (twice)",
+      "state": "up",
+      "reason": "200 in 721 ms",
       "url": "https://bakery.burntends.com.sg/",
       "group": "behg",
-      "ms": 20019,
+      "ms": 721,
       "ipv6Checked": false,
-      "streak": 2,
-      "alerted": "down"
+      "streak": 1,
+      "alerted": "up"
     },
     "cellars": {
-      "state": "down",
-      "reason": "timeout after 20s (twice)",
+      "state": "up",
+      "reason": "200 in 696 ms",
       "url": "https://burntendscellars.com.sg/",
       "group": "behg",
-      "ms": 20022,
+      "ms": 696,
       "ipv6Checked": false,
-      "streak": 2,
-      "alerted": "down"
+      "streak": 1,
+      "alerted": "up"
     },
     "meatsmith-xpress": {
-      "state": "down",
-      "reason": "timeout after 20s (twice)",
+      "state": "up",
+      "reason": "200 in 653 ms",
       "url": "https://xpress.meatsmith.com.sg/",
       "group": "behg",
-      "ms": 20021,
+      "ms": 653,
       "ipv6Checked": false,
-      "streak": 2,
-      "alerted": "down"
+      "streak": 1,
+      "alerted": "up"
     }
   }
 }
